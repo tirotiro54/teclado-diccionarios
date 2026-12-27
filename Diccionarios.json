@@ -1,4 +1,3 @@
 [
-  {"name":"English (UK)","language":"en","country":"GB","sha1":"1f89dac2b8eed2064f4ba460f85a1d15f7a0c4e8","version":100,"archive":"https://raw.githubusercontent.com/tirotiro54/teclado-diccionarios/main/en_GB.zip"},
   {"name":"Español (ES)","language":"es","country":"ES","sha1":"2e23f4d3ae953c3d80c4f45aee116607c7d2d652","version":100,"archive":"https://raw.githubusercontent.com/tirotiro54/teclado-diccionarios/main/es_ES.zip"}
 ]
